@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "/home/runner/workspace/Your-CFO-Teams-IONET-C-/Teams-io-Net/YourCFOApp.Client/bin/Debug/net7.0/wwwroot/_framework/blazor.webassembly.js",
+      "PackagePath": "staticwebassets/_framework/blazor.webassembly.js"
+    },
+    {
+      "Id": "/home/runner/workspace/Your-CFO-Teams-IONET-C-/Teams-io-Net/YourCFOApp.Client/obj/Debug/net7.0/build-gz/uKi6lgo5.gz",
+      "PackagePath": "staticwebassets/_framework/blazor.webassembly.js.gz"
+    },
+    {
+      "Id": "/home/runner/workspace/Your-CFO-Teams-IONET-C-/Teams-io-Net/YourCFOApp.Client/obj/Debug/net7.0/scopedcss/bundle/YourCFOApp.Client.styles.css",
+      "PackagePath": "staticwebassets/YourCFOApp.Client.styles.css"
+    },
+    {
+      "Id": "/home/runner/workspace/Your-CFO-Teams-IONET-C-/Teams-io-Net/YourCFOApp.Client/wwwroot/css/app.css",
+      "PackagePath": "staticwebassets/css/app.css"
+    },
+    {
+      "Id": "/home/runner/workspace/Your-CFO-Teams-IONET-C-/Teams-io-Net/YourCFOApp.Client/wwwroot/sample-data/weather.json",
+      "PackagePath": "staticwebassets/sample-data/weather.json"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.YourCFOApp.Client.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.build.YourCFOApp.Client.props",
+      "PackagePath": "build\\YourCFOApp.Client.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.buildMultiTargeting.YourCFOApp.Client.props",
+      "PackagePath": "buildMultiTargeting\\YourCFOApp.Client.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.buildTransitive.YourCFOApp.Client.props",
+      "PackagePath": "buildTransitive\\YourCFOApp.Client.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

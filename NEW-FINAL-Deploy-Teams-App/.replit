@@ -1,0 +1,34 @@
+modules = ["dotnet-7.0", "web", "nodejs-20", "java-graalvm22.3"]
+[agent]
+expertMode = true
+
+[nix]
+channel = "stable-25_05"
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "YourCFO .NET App"
+
+[[workflows.workflow]]
+name = "YourCFO .NET App"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "cd Your-CFO-Teams-IONET-C-/Teams-io-Net && unset DATABASE_URL && dotnet run --project YourCFOApp.Server"
+waitForPort = 5000
+
+[workflows.workflow.metadata]
+outputType = "webview"
+
+[[ports]]
+localPort = 5000
+externalPort = 80
